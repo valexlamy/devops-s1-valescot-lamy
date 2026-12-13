@@ -103,4 +103,34 @@ La revue doit vérifier :
 Toute anomalie détectée doit être corrigée avant la fusion.
 
 
+## 5. Traitement des conflits
 
+En cas de conflit entre plusieurs modifications, la procédure suivante doit être appliquée :
+
+1. Identifier les fichiers concernés avec `git status`.
+2. Examiner les modifications en conflit.
+3. Comparer les différentes versions.
+4. Conserver ou combiner les modifications appropriées.
+5. Supprimer les marqueurs de conflit.
+6. Ajouter les fichiers corrigés avec `git add`.
+7. Terminer l'opération Git en cours.
+
+Les conflits doivent être résolus avec prudence afin de préserver les contributions de chaque membre de l'équipe.
+
+## 6. Definition of Done (DoD)
+
+Une tâche est considérée comme terminée lorsque les conditions suivantes sont respectées :
+
+- Les exigences de la tâche sont satisfaites.
+- Les fichiers sont correctement organisés et documentés.
+- Les modifications sont enregistrées dans Git.
+- Les commits possèdent des messages explicites.
+- Les vérifications nécessaires ont été effectuées.
+- Les modifications ont été présentées pour revue.
+- Les anomalies et conflits éventuels ont été corrigés.
+- La fusion dans `main` a été réalisée avec succès.
+- Les modifications ont été publiées sur le dépôt distant.
+
+## 7. Engagement des contributeurs
+
+Chaque contributeur s'engage à respecter les règles établies, à communiquer clairement sur ses modifications et à participer à l'amélioration continue de la qualité du projet.
